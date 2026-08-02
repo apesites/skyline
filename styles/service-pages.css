@@ -1,0 +1,118 @@
+.services-page-landing{
+    width: 100%;
+    height: 70lvh;
+    padding-bottom: 2rem;
+    background-image: url(../images/services.background.png);
+    background-position: center;
+    background-size: cover;
+}
+.services-page-inner{
+    width: 80%;
+    height: 100%;
+    margin:  0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background-color: rgb(50, 158, 194, 0.2);
+    backdrop-filter: blur(2px);
+    border-radius: 5rem;
+    color: white;
+}
+
+.services-page-inner h1{
+    text-align: center;
+    font-size: 45px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    padding-top: 0;
+    margin-top: 0;
+}
+.services-page-inner span{
+    color: yellow;
+}
+.service-header-default{
+    color: yellow;
+}
+.services-page-inner p{
+    text-align: center;
+}
+
+
+.service-page-content-con{
+    width: 100%;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+}
+.service-page-content-inner{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.service-page-content-inner h2, p{
+    text-align: center;
+}
+.service-page-content-inner hr{
+    width: 35%;
+    border: solid 1px rgb(27, 51, 75);
+
+}
+
+.service-page-split-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.first-split{
+    width: 45%;
+}
+.second-split{
+    width: 45%;
+}
+
+.service-page-content-inner button{
+    width: 9rem;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    margin-top: 3rem;
+    background-color: rgb(27, 51, 75);
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+
+@media (max-width: 650px) {
+    .services-page-inner{
+        width: 95%;
+        border-radius: 10px;
+    }
+    .services-page-inner h1{
+        font-size: 25px;
+    }
+    .services-page-inner p{
+        font-size: 13px;
+        color: rgb(176, 176, 176);
+    }
+    .service-page-content-inner span{
+        display: none;
+    }
+}
+
+@media (max-width: 730px) {
+    .service-page-split-content{
+        display: flex;
+        flex-direction: column;
+        width: 95%;
+        margin: 0 auto;
+    }
+    .first-split{
+        width: 100%;
+    }
+    .second-split{
+        width: 100%;
+    }
+}
